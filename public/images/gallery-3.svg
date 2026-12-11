@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Волнообразный градиент">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#059669"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg3)"/>
+  <path d="M0 380 Q 200 280 400 380 T 800 380 V 600 H 0 Z" fill="#34d399" opacity="0.55"/>
+  <path d="M0 440 Q 200 340 400 440 T 800 440 V 600 H 0 Z" fill="#a7f3d0" opacity="0.45"/>
+  <path d="M0 500 Q 200 420 400 500 T 800 500 V 600 H 0 Z" fill="#ecfeff" opacity="0.55"/>
+</svg>

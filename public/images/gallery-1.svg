@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Абстрактный пейзаж с горами">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfdbfe"/>
+      <stop offset="1" stop-color="#e0e7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="640" cy="140" r="70" fill="#fde68a"/>
+  <path d="M0 600 L210 260 L360 440 L470 320 L800 600 Z" fill="#818cf8"/>
+  <path d="M0 600 L180 380 L340 600 Z" fill="#6366f1"/>
+  <path d="M420 600 L600 400 L800 600 Z" fill="#a5b4fc"/>
+  <path d="M210 260 L250 322 L170 322 Z" fill="#ffffff" opacity="0.85"/>
+</svg>
